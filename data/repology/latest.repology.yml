@@ -1,3 +1,25 @@
+- repo: nix_stable_24_05
+  srcname: fm-go
+  visiblename: fm
+  version: 1.1.0
+  origversion: null
+  status: outdated
+  summary: A terminal based file manager
+  maintainers:
+    - torres.anderson.85@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: fm
+  visiblename: fm
+  version: 0-unstable-2024-01-03
+  origversion: null
+  status: legacy
+  summary: Small, general purpose file manager built with GTK4
+  maintainers:
+    - me@aleksana.moe
+  licenses:
+    - MIT
 - repo: aur
   srcname: fm-bin
   binname: fm-bin
@@ -33,28 +55,6 @@
     - me@aleksana.moe
   licenses:
     - MIT
-- repo: nix_stable_24_05
-  srcname: fm-go
-  visiblename: fm
-  version: 1.1.0
-  origversion: null
-  status: outdated
-  summary: A terminal based file manager
-  maintainers:
-    - torres.anderson.85@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: fm
-  visiblename: fm
-  version: 0-unstable-2024-01-03
-  origversion: null
-  status: legacy
-  summary: Small, general purpose file manager built with GTK4
-  maintainers:
-    - me@aleksana.moe
-  licenses:
-    - MIT
 - repo: nix_stable_24_11
   srcname: fm-go
   visiblename: fm
@@ -122,6 +122,28 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: fm-go
+  visiblename: fm
+  version: 1.2.0
+  origversion: null
+  status: newest
+  summary: Terminal based file manager
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: fm
+  visiblename: fm
+  version: 0-unstable-2024-01-03
+  origversion: null
+  status: legacy
+  summary: Small, general purpose file manager built with GTK4
+  maintainers:
+    - me@aleksana.moe
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: fm-go
   visiblename: fm
   version: 1.2.0
