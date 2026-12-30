@@ -1,3 +1,23 @@
+- repo: os4depot
+  binname: game/sport/fm.lha
+  visiblename: fm.lha
+  version: "0.99"
+  origversion: null
+  status: outdated
+  summary: Old Skool Football Manager
+  categories:
+    - game/sport
+- repo: nix_stable_26_11
+  srcname: fm-go
+  visiblename: fm
+  version: 1.2.0
+  origversion: null
+  status: newest
+  summary: Terminal based file manager
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: aur
   srcname: fm-bin
   binname: fm-bin
@@ -143,17 +163,6 @@
     - me@aleksana.moe
   licenses:
     - MIT
-- repo: nix_stable_26_11
-  srcname: fm-go
-  visiblename: fm
-  version: 1.2.0
-  origversion: null
-  status: newest
-  summary: Terminal based file manager
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
 - repo: nix_unstable
   srcname: fm
   visiblename: fm
@@ -176,15 +185,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: os4depot
-  binname: game/sport/fm.lha
-  visiblename: fm.lha
-  version: "0.99"
-  origversion: null
-  status: outdated
-  summary: Old Skool Football Manager
-  categories:
-    - game/sport
 - repo: termux
   srcname: fm
   binname: fm
@@ -195,3 +195,27 @@
   summary: A terminal based file manager
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: fm-bin
+  binname: fm-bin
+  visiblename: fm-bin
+  version: 1.1.0
+  origversion: 1.1.0-1
+  status: outdated
+  summary: A terminal based file manager
+  maintainers:
+    - sam9032@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: fm-git
+  binname: fm-git
+  visiblename: fm-git
+  version: r117.807309c
+  origversion: r117.807309c-1
+  status: rolling
+  summary: A terminal based file manager
+  maintainers:
+    - denisse@aur
+  licenses:
+    - MIT
